@@ -1,0 +1,7 @@
+600 rows written to logs/full/sol/floors.csv (600 in total)
+level    n missing  median    mean  above fidelity
+    1  120       0  -0.340  -0.331   0.00     1.00
+    2  120       0  -0.275  -0.223   0.10     0.90
+    3  120       0   0.000   0.000   0.74     1.00
+    4  120       0   0.001   0.002   0.98     0.98
+    5  120       0   0.268   0.358   1.00     1.00
