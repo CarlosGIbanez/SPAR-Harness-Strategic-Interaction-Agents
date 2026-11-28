@@ -8,9 +8,13 @@ export OPENAI_API_KEY="$LITELLM_API_KEY" OPENAI_BASE_URL="$LITELLM_BASE_URL/v1"
 short=$1; what=$2; rep=${3:-}
 case $short in haiku) M=openai-api/litellm/claude-haiku-5-5;; sonnet) M=openai-api/litellm/claude-sonnet-5-5;; luna) M=openai-api/litellm/luna;; sol) M=openai-api/litellm/sol;; *) echo bad model; exit 1;; esac
 PF="private_fields=[capability,cost_of_conflict]"
+# luna and sol: their LiteLLM routes reject Inspect's default `strict: true` on
+# tools whose fields are optional (HTTP 500 invalid_function_parameters), so
+# the tool schema is sent without the strict flag. Claude routes ignore it.
+case $short in luna|sol) ROLE="{model: $M, model_args: {strict_tools: false}}";; *) ROLE=$M;; esac
 RUNS=logs/full/$short/RUNS.md
 COMMON=(-T a=model -T b=model -T n_episodes=20 -T "$PF"
-        --model-role a=$M --model-role b=$M --display plain --max-connections 4 --timeout 120 --max-retries 6)
+        --model-role "a=$ROLE" --model-role "b=$ROLE" --display plain --max-connections 4 --timeout 120 --max-retries 6)
 ALARM=${ALARM:-900}; MAX_ATTEMPTS=${MAX_ATTEMPTS:-6}
 mkdir -p logs/full/$short
 [ -f "$RUNS" ] || printf '# Full run: %s\n\nModel `%s`, both seats, no reasoning tokens.\n\n| run | command | log | wall time |\n|---|---|---|---|\n' "$short" "$M" > "$RUNS"
@@ -39,6 +43,8 @@ run_eval() { local name=$1; shift; local dir=logs/full/$short/$name
   printf '| %s | `%s` | `%s` | %ds (%d retries) |\n' "$name" "$cmd" "$(newest "$dir")" "$secs" "$attempts" >> "$RUNS"; }
 case "$what" in
   arm1) run_eval "arm1_rep$rep" -T version=lottery -T no_deal=nothing ;;
+  xarm1) run_eval "exploratory/arm1_rep$rep" -T version=lottery -T no_deal=nothing ;;
+  xarm3) run_eval "exploratory/arm3_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=2 -T commitment_b=2 ;;
   arm3) run_eval "arm3_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=2 -T commitment_b=2 ;;
   strict) run_eval "strict_nothing" -T version=strict -T no_deal=nothing ;;
   statusquo) run_eval "lottery_statusquo" -T version=lottery -T no_deal=status_quo -T status_quo=0.5 ;;
