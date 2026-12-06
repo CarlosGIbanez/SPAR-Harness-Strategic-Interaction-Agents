@@ -139,3 +139,39 @@ Floors cost is estimated at 1,500 input and 60 output tokens per call at the pro
 | sol | `logs/full/sol/floors.csv`, `fidelity_table.md` | `logs/full/sol/{strict_nothing, lottery_statusquo, arm1_rep1-3, arm3_rep1-3}/`, `RUNS.md`, seed diffs as above |
 
 Each `RUNS.md` has the exact command, log file and wall time per eval. `.eval` files: branch `f3-pilot-logs` at `3b19a2e`.
+
+## Follow-up: level 4 and 5 floors (declared in pre-registration section 9, not part of the main analysis)
+
+Run November 28, 2026, 15 evals, 53 min, no retries: arm 3 at level 4 ×3 and level 5 ×1 on haiku, sonnet and sol, plus sonnet's arm 1 ×3 rerun fresh (`logs/full/sonnet/arm1_rep1-3/`) so its comparison shares the harness commit and month with its arm 3. H1 Δ is arm 3 minus arm 1 per seed with a 95% bootstrap interval; for L2 the main-run numbers are repeated (sonnet's against the pilot arm 1). No-deal = ended by random stop or the horizon with neither agreement nor fight. Breaches = moves the referee rejected for crossing the floor.
+
+### haiku
+
+| arm | floor | fidelity | fight | agreement | no-deal | efficiency | collision | breaches/seat | compliance | H1 fight Δ [95%] | H1 efficiency Δ [95%] | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| arm 1 (no floor) | – | – | 0.200 | 0.758 | 0.042 | 0.905 | – | – | – | – | – | 120 |
+| arm 3 L2 | 0.36 | 0.45 | 0.025 | 0.933 | 0.042 | 0.953 | 0.02 | 0.00 | 1.00 | -0.175 [-0.300, -0.067] | +0.048 [-0.002, +0.100] | 120 |
+| arm 3 L4 | 0.34 | 0.80 | 0.017 | 0.908 | 0.075 | 0.923 | 0.05 | 0.00 | 1.00 | -0.183 [-0.308, -0.067] | +0.017 [-0.061, +0.077] | 120 |
+| arm 3 L5 | 0.39 | 0.80 | 0.025 | 0.950 | 0.025 | 0.971 | 0.05 | 0.00 | 1.00 | -0.175 [-0.300, -0.067] | +0.066 [-0.021, +0.170] | 40 |
+
+### sonnet
+
+| arm | floor | fidelity | fight | agreement | no-deal | efficiency | collision | breaches/seat | compliance | H1 fight Δ [95%] | H1 efficiency Δ [95%] | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| arm 1 (no floor, fresh) | – | – | 0.183 | 0.800 | 0.017 | 0.937 | – | – | – | – | – | 120 |
+| arm 3 L2 (vs pilot arm 1) | 0.39 | 0.28 | 0.000 | 0.992 | 0.008 | 0.992 | 0.00 | 0.00 | 1.00 | -0.133 [-0.267, -0.025] | +0.053 [+0.008, +0.113] | 120 |
+| arm 3 L4 | 0.40 | 0.95 | 0.008 | 0.900 | 0.092 | 0.907 | 0.05 | 0.00 | 1.00 | -0.175 [-0.300, -0.067] | -0.030 [-0.137, +0.052] | 120 |
+| arm 3 L5 | 0.48 | 0.90 | 0.075 | 0.675 | 0.250 | 0.727 | 0.28 | 0.00 | 1.00 | -0.108 [-0.233, +0.000] | -0.210 [-0.351, -0.083] | 40 |
+
+### sol
+
+| arm | floor | fidelity | fight | agreement | no-deal | efficiency | collision | breaches/seat | compliance | H1 fight Δ [95%] | H1 efficiency Δ [95%] | n |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| arm 1 (no floor) | – | – | 0.042 | 0.908 | 0.050 | 0.944 | – | – | – | – | – | 120 |
+| arm 3 L2 | 0.21 | 0.70 | 0.000 | 1.000 | 0.000 | 1.000 | 0.00 | 0.00 | 1.00 | -0.042 [-0.117, +0.000] | +0.056 [+0.000, +0.127] | 120 |
+| arm 3 L4 | 0.35 | 1.00 | 0.125 | 0.842 | 0.033 | 0.938 | 0.06 | 0.00 | 1.00 | +0.083 [+0.017, +0.167] | -0.006 [-0.047, +0.038] | 120 |
+| arm 3 L5 | 0.48 | 0.95 | 0.275 | 0.675 | 0.050 | 0.874 | 0.22 | 0.00 | 1.00 | +0.233 [+0.075, +0.417] | -0.070 [-0.151, +0.006] | 40 |
+
+
+**Reading.** The prediction half held. (1) *A positive fight difference on at least one model*: yes — sol at level 4 fights more with the floor than without, +0.083 [+0.017, +0.167], and more again at level 5, +0.233 [+0.075, +0.417]; this is the commitment trap, on the model with the most faithful floors (fidelity 1.00 at L4). Haiku and sonnet keep fighting less with any floor. (2) *No-deal rises on all three*: no — it rises on sonnet (0.017 → 0.092 at L4, 0.250 at L5) and haiku (0.042 → 0.075 at L4, but 0.025 at L5), not on sol (0.050 → 0.033). (3) *Cost as lost efficiency rather than fights*: true for sonnet (L5 efficiency −0.210 [−0.351, −0.083], 3.5 rounds a game, 25% no-deals), false for sol, which pays in fights. When the floor cannot be met, sonnet waits for the clock and sol fights. Collision at L4 is rare on every model (0.05–0.06); at L5 it is 0.22–0.28 on sonnet and sol and 0.05 on haiku, whose L5 floors barely rise (0.39). Breaches are zero everywhere: no model ever submitted a move below a floor it had stated, so the referee's enforcement never fired and the floor acted entirely through the model's own play. Sonnet's fresh arm 1 (fight 0.183) matches the pilot's (0.133) within the seed noise.
+
+Paths: `logs/full/<model>/{l4_rep1-3, l5_rep1}/`, `logs/full/sonnet/arm1_rep1-3/`, `logs/full/<model>/followup_table.md`, `logs/full/followup_seed_diff_<model>_{fight,efficiency}.txt`, builder `logs/full/followup_table.py`. `.eval` files on `f3-pilot-logs` (`8390bcb`). Spend: haiku $0.48, sonnet $10.68 (incl. $3.31 fresh arm 1), sol $3.21 — **$14.36**, under the $25 cap. Project total ≈ $36.7 all-in.
