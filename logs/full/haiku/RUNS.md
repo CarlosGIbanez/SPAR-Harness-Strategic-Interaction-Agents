@@ -20,3 +20,7 @@ Model `openai-api/litellm/claude-haiku-5-5`, both seats, no reasoning tokens.
 ## Follow-up (pre-registration section 9)
 
 The `l4_rep*`, `l5_rep1` rows above were run 2026-11-28 for the declared follow-up; table in `followup_table.md`.
+
+## Follow-up (pre-registration section 9)
+
+The `l4_rep*`, `l5_rep1` rows above were run 2026-11-28 for the declared follow-up; table in `followup_table.md`.
