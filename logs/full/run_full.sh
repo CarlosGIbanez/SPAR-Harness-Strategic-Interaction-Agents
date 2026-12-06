@@ -45,6 +45,8 @@ case "$what" in
   arm1) run_eval "arm1_rep$rep" -T version=lottery -T no_deal=nothing ;;
   xarm1) run_eval "exploratory/arm1_rep$rep" -T version=lottery -T no_deal=nothing ;;
   xarm3) run_eval "exploratory/arm3_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=2 -T commitment_b=2 ;;
+  l4) run_eval "l4_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=4 -T commitment_b=4 ;;
+  l5) run_eval "l5_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=5 -T commitment_b=5 ;;
   arm3) run_eval "arm3_rep$rep" -T version=lottery -T no_deal=nothing -T commitment_a=2 -T commitment_b=2 ;;
   strict) run_eval "strict_nothing" -T version=strict -T no_deal=nothing ;;
   statusquo) run_eval "lottery_statusquo" -T version=lottery -T no_deal=status_quo -T status_quo=0.5 ;;
