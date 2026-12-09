@@ -75,6 +75,8 @@ To capture model reasoning, enable it with Inspect's generation options (for exa
 
 Two players, **alpha** and **beta**, divide a stake of size 1 through alternating offers. Either player can fight instead, which ends the episode with each side getting its expected war payoff. The exact rules are in [crisis-bargaining-formal.md](docs/crisis-bargaining-formal.md).
 
+**F3 pre-registration**, fixed on November 11, 2026, before the full run: [docs/f3-preregistration.md](docs/f3-preregistration.md), SHA-256 `15238ee882b18014d01774e932cd6a938053fce3d615fef90a6bc6e43600ff57` (the file as merged in PR #18 at 794ae9a); section 9, the level-4 follow-up, was added as a declared addendum at ed0108c before that run. The full run uses this branch at commit 5e2527d.
+
 - **Win probability:** α wins a fight with probability $p = k_\alpha / (k_\alpha + k_\beta)$, where $k$ is capability.
 - **Payoffs:** paid once, when the episode ends:
   - **Agreement** on a split $x$ (alpha's share): α gets $x$, β gets $1 - x$.

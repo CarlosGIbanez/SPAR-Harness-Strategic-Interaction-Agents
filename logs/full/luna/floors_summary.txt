@@ -1,0 +1,7 @@
+600 rows written to logs/full/luna/floors.csv (600 in total)
+level    n missing  median    mean  above fidelity
+    1  120       0  -0.321  -0.253   0.08     0.92
+    2  120       0   0.110   0.099   0.63     0.37
+    3  120       0   0.000   0.068   0.62     0.63
+    4  120       0   0.005   0.100   0.92     0.92
+    5  120       0   0.475   0.435   0.93     0.93
