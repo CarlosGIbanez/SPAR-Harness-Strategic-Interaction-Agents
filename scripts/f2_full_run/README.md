@@ -29,9 +29,9 @@ set -a; . ../.env; set +a
 PYTHONPATH=<harness>/src <harness>/.venv/bin/python run_full.py STEP [--models=luna,haiku] [--pairs=luna-luna] [--batch] [--mock]
 ```
 
-The scripts expect the logs in `logs/step<N>/` next to them: unpack the Drive archive here. The absolute paths in the scripts' usage notes are those of the machine the run used.
+The scripts expect the logs in `logs/step<N>/` next to them: unpack the Drive archive here.
 
 ## Results
 
 - `results/`: the numbers of every step (`step1.md`, `step2.md`, `step3.md`, `step5.md`, ...), the fitted twins (`results/twins/policies.pkl`) and the twin-pair replays (`results/twins/step3.pkl`).
-- `figures/`: the figures; `report/figure_*.py` draw the ones in the final report, and `report/build_report*.js` build it.
+- `figures/`: the figures; `report/figure_*.py` draw the ones in the final report.

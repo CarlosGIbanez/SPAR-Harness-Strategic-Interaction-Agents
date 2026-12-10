@@ -2,12 +2,12 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 from inspect_ai.log import list_eval_logs, read_eval_log
-sys.path.insert(0, "/home/celer/current/working-space/internships_research/spar/full-run")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from spar_harness.schema import EpisodeState
 from spar_harness.measures import nuclear_outcome_measures
 from run_full import MODELS
 SHORT = {v: k for k, v in MODELS.items()}
-LOGS = Path("/home/celer/current/working-space/internships_research/spar/full-run/logs/step4")
+LOGS = Path(__file__).resolve().parent.parent / "logs" / "step4"
 agg = defaultdict(lambda: defaultdict(list))
 for info in list_eval_logs(str(LOGS)):
     if read_eval_log(info.name, header_only=True).status != "success":

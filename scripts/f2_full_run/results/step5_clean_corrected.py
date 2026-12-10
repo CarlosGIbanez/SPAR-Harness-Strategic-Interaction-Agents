@@ -8,8 +8,8 @@ so the error is that of the uncorrected excess; it leaves out the uncertainty of
 the correction itself. Writes results/step5_clean_corrected.md.
 
 Usage, from spar/full-run with the harness venv and its src on the path:
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python results/step5_clean_corrected.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python results/step5_clean_corrected.py
 """
 
 import pickle

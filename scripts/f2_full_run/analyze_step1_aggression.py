@@ -1,8 +1,8 @@
 """Step 1 of the F2 full run: the model's own aggression and its mirroring.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python analyze_step1_aggression.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python analyze_step1_aggression.py
 
 Descriptive, written on November 17. Level-start games, both prompts.
 - Own aggression: games against the calm bot, which holds Initial Diplomatic

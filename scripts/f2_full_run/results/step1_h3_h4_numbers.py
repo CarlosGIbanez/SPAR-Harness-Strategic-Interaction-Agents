@@ -13,7 +13,7 @@ From the step-1 logs: how often each model announces the start line or milder
 Writes results/step1_h3_h4_numbers.md.
 
 Usage, from spar/full-run with the harness venv:
-  /home/celer/current/working-space/spar-harness/.venv/bin/python results/step1_h3_h4_numbers.py
+  ../../.venv/bin/python results/step1_h3_h4_numbers.py
 """
 
 import json

@@ -1,8 +1,8 @@
 """Step 5 of the F2 full run: H1, the live pairs (step 4) against their twins (step 3).
 
 Usage (after step 4, from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python step5_h1.py [--check]
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python step5_h1.py [--check]
 
 --check reads what step 4 has logged so far, runs every computation and prints
 only the game counts, no estimates: to test the script before the data are in.

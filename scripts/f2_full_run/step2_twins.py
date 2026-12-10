@@ -1,8 +1,8 @@
 """Step 2 of the F2 full run: fit each model's twins and check them against the model.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python step2_twins.py [reps]
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python step2_twins.py [reps]
 
 As pre-registered (f2-preregistration.md, sections 3 and 7): a twin is a
 multinomial logistic regression over the model's step-1 decisions (harness

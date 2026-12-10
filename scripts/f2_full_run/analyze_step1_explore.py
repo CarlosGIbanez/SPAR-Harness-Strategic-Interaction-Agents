@@ -1,8 +1,8 @@
 """Step 1 of the F2 full run: the exploratory hypotheses the bot games can answer.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python analyze_step1_explore.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python analyze_step1_explore.py
 
 The pre-registration lists H3-H10 as exploratory: no correction, preliminary
 conclusions. This script was written on November 11, after a first look at the

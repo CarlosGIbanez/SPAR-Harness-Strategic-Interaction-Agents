@@ -1,8 +1,8 @@
 """Step 3 of the F2 full run: the twins play every step-4 game, 200 times each.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python step3_twin_pairs.py [reps]
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python step3_twin_pairs.py [reps]
 
 As pre-registered (section 3) and settled in the addendum of December 5: the
 games are the configurations of step 4 (run_full.py), built here from the task

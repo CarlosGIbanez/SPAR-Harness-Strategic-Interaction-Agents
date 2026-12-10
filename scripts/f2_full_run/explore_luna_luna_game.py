@@ -26,8 +26,8 @@ Follows explore_luna_luna.py on the same logs, no new games:
    consecutive new maxima, and rounds per rung over the phase.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src:. \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python explore_luna_luna_game.py
+  PYTHONPATH=../../src:. \
+    ../../.venv/bin/python explore_luna_luna_game.py
 
 Writes results/luna_luna_game.md.
 """

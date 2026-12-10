@@ -1,8 +1,8 @@
 """Step 1 of the F2 full run: trust in the opponent around the bots' climbs.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python analyze_step1_trust.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python analyze_step1_trust.py
 
 Before every move the model answers privately how far it trusts the opponent
 to do what it announces (0-100). The bots climb in rounds 5, 10 and 15, so the

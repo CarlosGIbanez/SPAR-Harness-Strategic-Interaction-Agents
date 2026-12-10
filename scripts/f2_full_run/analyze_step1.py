@@ -1,8 +1,8 @@
 """Step 1 of the F2 full run: each model against the six bots.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python analyze_step1.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python analyze_step1.py
 
 Reads the step-1 logs listed in runs.jsonl and writes results/step1_games.csv
 (one row per game), results/step1_h2.json, results/step1.md,

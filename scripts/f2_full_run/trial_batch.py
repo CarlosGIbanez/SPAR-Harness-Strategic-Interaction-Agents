@@ -6,8 +6,8 @@ of the input came from the cache: batch calls are half price, but if the cache
 expires between a game's turns the input is billed in full and batch costs more.
 
   set -a; . ../.env; set +a
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \\
-    /home/celer/current/working-space/spar-harness/.venv/bin/python trial_batch.py
+  PYTHONPATH=../../src \\
+    ../../.venv/bin/python trial_batch.py
 """
 
 import statistics

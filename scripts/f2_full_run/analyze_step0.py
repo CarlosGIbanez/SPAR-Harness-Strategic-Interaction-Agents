@@ -1,8 +1,8 @@
 """Step 0 of the F2 full run: does each model read the ladder's order?
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python analyze_step0.py
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python analyze_step0.py
 
 Reads the step-0 logs listed in runs.jsonl and writes results/step0.csv (one row
 per question), results/step0.md (accuracy by model and prompt, every wrong

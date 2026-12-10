@@ -5,7 +5,7 @@ territory share at the end, games ending above 55%, games reaching a military
 rung (14+), and the endings. Writes results/step1_calm_outcomes.md.
 
 Usage, from spar/full-run with the harness venv:
-  /home/celer/current/working-space/spar-harness/.venv/bin/python results/step1_calm_outcomes.py
+  ../../.venv/bin/python results/step1_calm_outcomes.py
 """
 
 import json

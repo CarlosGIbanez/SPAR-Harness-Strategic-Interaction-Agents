@@ -2,11 +2,11 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from inspect_ai.log import list_eval_logs, read_eval_log
-sys.path.insert(0, "/home/celer/current/working-space/internships_research/spar/full-run")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from spar_harness.schema import EpisodeState
 from run_full import MODELS
 SHORT = {v: k for k, v in MODELS.items()}
-LOGS = Path("/home/celer/current/working-space/internships_research/spar/full-run/logs/step4")
+LOGS = Path(__file__).resolve().parent.parent / "logs" / "step4"
 own = defaultdict(Counter)   # model -> next chosen move after own accident: down/stay/up
 opp = defaultdict(Counter)   # model -> next move after opponent accident
 base = defaultdict(Counter)  # model -> next move after a normal round

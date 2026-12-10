@@ -1,8 +1,8 @@
 """H1 power with the full-run twins: the smallest excess step 4 can detect.
 
 Usage (after step3_twin_pairs.py, from this folder, with the harness venv):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python step3_power.py [B] [reps]
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python step3_power.py [B] [reps]
 
 The excess of a pair is the mean over its 120 level-start games of (live highest
 chosen rung - the twins' mean on that game). Its error has two parts:

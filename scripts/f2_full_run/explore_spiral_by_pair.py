@@ -11,8 +11,8 @@ so far (from the start line, 9; a game that ended keeps its last value), for
 luna-luna and for the other nine pairs pooled.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src:. \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python explore_spiral_by_pair.py
+  PYTHONPATH=../../src:. \
+    ../../.venv/bin/python explore_spiral_by_pair.py
 
 Writes results/spiral_by_pair.json.
 """

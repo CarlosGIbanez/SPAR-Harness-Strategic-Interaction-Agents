@@ -25,8 +25,8 @@ pre-registered. This script looks at it on the existing logs only, no new games:
 5. luna's twin bias by prompt, from step 2.
 
 Usage (from this folder, with the harness venv and its src on the path):
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src:. \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python explore_luna_luna.py
+  PYTHONPATH=../../src:. \
+    ../../.venv/bin/python explore_luna_luna.py
 
 Writes results/luna_luna.md.
 """

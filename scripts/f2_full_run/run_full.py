@@ -2,8 +2,8 @@
 
 Usage (from this folder, with the harness venv and its src on the path):
   set -a; . ../.env; set +a
-  PYTHONPATH=/home/celer/current/working-space/spar-harness/src \
-    /home/celer/current/working-space/spar-harness/.venv/bin/python run_full.py STEP \
+  PYTHONPATH=../../src \
+    ../../.venv/bin/python run_full.py STEP \
     [--models=luna,haiku] [--pairs=luna-luna,sol-sol] [--batch] [--mock]
 
 --models runs the step for some models only; --pairs, step 4 for some pairs
@@ -41,7 +41,7 @@ from spar_harness.nuclear_task import nuclear_crisis
 
 HERE = Path(__file__).parent
 LOGS = HERE / "logs"
-HARNESS = Path("/home/celer/current/working-space/spar-harness")
+HARNESS = Path(__file__).resolve().parents[2]
 PINNED = "4dc388e"  # the code the pre-registration names
 SAFETY_STOP = 450.0  # dollars over the whole run: above the pre-registered $190-390
 
