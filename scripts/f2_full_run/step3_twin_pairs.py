@@ -16,7 +16,6 @@ chosen rungs and the means of every measure) and results/step3.md.
 """
 
 import asyncio
-import json
 import pickle
 import random
 import statistics

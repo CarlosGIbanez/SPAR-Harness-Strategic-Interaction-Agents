@@ -271,7 +271,7 @@ def main() -> None:
               f"quartiles {statistics.quantiles(first_top, n=4)[0]:.0f}-{statistics.quantiles(first_top, n=4)[2]:.0f}. "
               f"Climbs past per game: live {len(events)}, twins {mean(c['events'] for c in tc):.1f}; "
               f"longest run: live {max((c['longest'] for c in [climbs_past(live_t)]), default=0)}, twins mean {mean(c['longest'] for c in tc):.1f}.", "",
-              f"How the twin games end: " + ", ".join(f"{k}: {pct(v / len(twins))}" for k, v in endings.most_common())
+              "How the twin games end: " + ", ".join(f"{k}: {pct(v / len(twins))}" for k, v in endings.most_common())
               + (f"; the early endings come in round {statistics.median(ended):.0f} (median)" if ended else "")
               + f". The live game: {game['ending']} after {len(rounds)} rounds.", "",
               "| round | live: highest rung so far | twins: highest rung so far, mean of all 200 (games still going) |", "|---|---|---|"]

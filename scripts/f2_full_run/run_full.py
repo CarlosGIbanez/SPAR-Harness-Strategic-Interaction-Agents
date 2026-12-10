@@ -24,7 +24,6 @@ PINNED, and no uncommitted changes. Seeds of the full run start at 1000, apart
 from every pilot seed.
 """
 
-import datetime as dt
 import json
 import random
 import subprocess
