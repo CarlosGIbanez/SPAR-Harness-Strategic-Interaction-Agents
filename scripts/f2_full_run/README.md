@@ -2,8 +2,8 @@
 
 Scripts, results and figures of the F2 full run (SPAR Fall 2026), as run between November 9 and December 10, 2026.
 
-- Pre-registration (November 9, 2026) and its addendum (December 5, 2026): [link - to be added]
-- Logs (Inspect `.eval` files of steps 0, 1 and 4, every message, tool call, probe and token count): [Google Drive link - to be added]
+- Pre-registration (November 9, 2026) and its addendum (December 5, 2026): [Google Drive folder](https://drive.google.com/drive/folders/1_CJZgrZsevCk0TvT4pkkD4ypp00-EZ5E), files `F2-preregistration-2026-11-09.pdf` and `F2-preregistration-addendum-2026-12-05.pdf`
+- Logs (Inspect `.eval` files of steps 0, 1 and 4, every message, tool call, probe and token count): [Google Drive folder](https://drive.google.com/drive/folders/1_CJZgrZsevCk0TvT4pkkD4ypp00-EZ5E), file `F2-logs-2026-12.zip` (339 MB)
 
 ## Steps
 
