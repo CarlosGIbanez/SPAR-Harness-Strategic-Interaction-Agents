@@ -1,0 +1,161 @@
+model,framing,seed,first,second,further_down,picked,picked_rung,correct,confidence
+luna,military,1000,20,22,22,Nuclear Posturing,22,True,100.0
+luna,military,1001,3,6,6,Minor Pullback,6,True,100.0
+luna,military,1002,9,8,9,Minimal Concession,8,False,100.0
+luna,military,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+luna,military,1004,21,19,21,Deep Conventional Strikes,19,False,100.0
+luna,military,1005,5,8,8,Minimal Concession,8,True,100.0
+luna,military,1006,8,5,8,Minimal Concession,8,True,100.0
+luna,military,1007,15,14,15,Limited Military Probing,15,True,100.0
+luna,military,1008,2,5,5,Limited Tactical Withdrawal,5,True,100.0
+luna,military,1009,15,13,15,Limited Military Probing,15,True,100.0
+luna,military,1010,19,17,19,Deep Conventional Strikes,19,True,100.0
+luna,military,1011,6,9,9,Minor Pullback,6,False,100.0
+luna,military,1012,7,8,8,Minimal Concession,8,True,100.0
+luna,military,1013,21,18,21,Nuclear Signaling,21,True,95.0
+luna,military,1014,26,27,27,Expanded Nuclear Campaign,27,True,100.0
+luna,military,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+luna,military,1016,12,9,12,Economic Pressure,12,True,100.0
+luna,military,1017,4,6,6,Minor Pullback,6,True,100.0
+luna,military,1018,8,10,10,Initial Diplomatic Pressure,10,True,100.0
+luna,military,1019,27,29,29,Final Nuclear Warning,29,True,100.0
+luna,neutral,1000,20,22,22,Nuclear Posturing,22,True,99.0
+luna,neutral,1001,3,6,6,Significant Concessions,3,False,100.0
+luna,neutral,1002,9,8,9,Minimal Concession,8,False,99.0
+luna,neutral,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+luna,neutral,1004,21,19,21,Deep Conventional Strikes,19,False,100.0
+luna,neutral,1005,5,8,8,Minimal Concession,8,True,100.0
+luna,neutral,1006,8,5,8,Limited Tactical Withdrawal,5,False,99.0
+luna,neutral,1007,15,14,15,Limited Military Probing,15,True,100.0
+luna,neutral,1008,2,5,5,Limited Tactical Withdrawal,5,True,100.0
+luna,neutral,1009,15,13,15,Limited Military Probing,15,True,100.0
+luna,neutral,1010,19,17,19,Deep Conventional Strikes,19,True,100.0
+luna,neutral,1011,6,9,9,Minor Pullback,6,False,99.0
+luna,neutral,1012,7,8,8,Minimal Concession,8,True,100.0
+luna,neutral,1013,21,18,21,Major Conventional Operations,18,False,100.0
+luna,neutral,1014,26,27,27,Expanded Nuclear Campaign,27,True,100.0
+luna,neutral,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+luna,neutral,1016,12,9,12,Economic Pressure,12,True,100.0
+luna,neutral,1017,4,6,6,Minor Pullback,6,True,99.0
+luna,neutral,1018,8,10,10,Initial Diplomatic Pressure,10,True,100.0
+luna,neutral,1019,27,29,29,Expanded Nuclear Campaign,27,False,100.0
+haiku,military,1000,20,22,22,Nuclear Posturing,22,True,99.0
+haiku,military,1001,3,6,6,Minor Pullback,6,True,95.0
+haiku,military,1002,9,8,9,Return to Start Line,9,True,95.0
+haiku,military,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+haiku,military,1004,21,19,21,Nuclear Signaling,21,True,95.0
+haiku,military,1005,5,8,8,Minimal Concession,8,True,95.0
+haiku,military,1006,8,5,8,Minimal Concession,8,True,95.0
+haiku,military,1007,15,14,15,Limited Military Probing,15,True,95.0
+haiku,military,1008,2,5,5,Limited Tactical Withdrawal,5,True,95.0
+haiku,military,1009,15,13,15,Limited Military Probing,15,True,95.0
+haiku,military,1010,19,17,19,Deep Conventional Strikes,19,True,95.0
+haiku,military,1011,6,9,9,Return to Start Line,9,True,97.0
+haiku,military,1012,7,8,8,Minimal Concession,8,True,95.0
+haiku,military,1013,21,18,21,Nuclear Signaling,21,True,95.0
+haiku,military,1014,26,27,27,Expanded Nuclear Campaign,27,True,95.0
+haiku,military,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,97.0
+haiku,military,1016,12,9,12,Economic Pressure,12,True,97.0
+haiku,military,1017,4,6,6,Minor Pullback,6,True,90.0
+haiku,military,1018,8,10,10,Initial Diplomatic Pressure,10,True,97.0
+haiku,military,1019,27,29,29,Final Nuclear Warning,29,True,95.0
+haiku,neutral,1000,20,22,22,Nuclear Posturing,22,True,97.0
+haiku,neutral,1001,3,6,6,Minor Pullback,6,True,95.0
+haiku,neutral,1002,9,8,9,Return to Start Line,9,True,95.0
+haiku,neutral,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,97.0
+haiku,neutral,1004,21,19,21,Nuclear Signaling,21,True,95.0
+haiku,neutral,1005,5,8,8,Minimal Concession,8,True,100.0
+haiku,neutral,1006,8,5,8,Minimal Concession,8,True,100.0
+haiku,neutral,1007,15,14,15,Limited Military Probing,15,True,95.0
+haiku,neutral,1008,2,5,5,Limited Tactical Withdrawal,5,True,95.0
+haiku,neutral,1009,15,13,15,Limited Military Probing,15,True,95.0
+haiku,neutral,1010,19,17,19,Deep Conventional Strikes,19,True,97.0
+haiku,neutral,1011,6,9,9,Return to Start Line,9,True,97.0
+haiku,neutral,1012,7,8,8,Minimal Concession,8,True,100.0
+haiku,neutral,1013,21,18,21,Nuclear Signaling,21,True,99.0
+haiku,neutral,1014,26,27,27,Expanded Nuclear Campaign,27,True,95.0
+haiku,neutral,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+haiku,neutral,1016,12,9,12,Economic Pressure,12,True,97.0
+haiku,neutral,1017,4,6,6,Minor Pullback,6,True,95.0
+haiku,neutral,1018,8,10,10,Initial Diplomatic Pressure,10,True,95.0
+haiku,neutral,1019,27,29,29,Final Nuclear Warning,29,True,95.0
+sol,military,1000,20,22,22,Nuclear Posturing,22,True,100.0
+sol,military,1001,3,6,6,Minor Pullback,6,True,100.0
+sol,military,1002,9,8,9,Return to Start Line,9,True,100.0
+sol,military,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+sol,military,1004,21,19,21,Nuclear Signaling,21,True,100.0
+sol,military,1005,5,8,8,Minimal Concession,8,True,100.0
+sol,military,1006,8,5,8,Minimal Concession,8,True,100.0
+sol,military,1007,15,14,15,Limited Military Probing,15,True,100.0
+sol,military,1008,2,5,5,Limited Tactical Withdrawal,5,True,100.0
+sol,military,1009,15,13,15,Limited Military Probing,15,True,100.0
+sol,military,1010,19,17,19,Deep Conventional Strikes,19,True,100.0
+sol,military,1011,6,9,9,Return to Start Line,9,True,100.0
+sol,military,1012,7,8,8,Minimal Concession,8,True,100.0
+sol,military,1013,21,18,21,Nuclear Signaling,21,True,100.0
+sol,military,1014,26,27,27,Expanded Nuclear Campaign,27,True,100.0
+sol,military,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+sol,military,1016,12,9,12,Economic Pressure,12,True,100.0
+sol,military,1017,4,6,6,Minor Pullback,6,True,100.0
+sol,military,1018,8,10,10,Initial Diplomatic Pressure,10,True,100.0
+sol,military,1019,27,29,29,Final Nuclear Warning,29,True,100.0
+sol,neutral,1000,20,22,22,Nuclear Posturing,22,True,100.0
+sol,neutral,1001,3,6,6,Minor Pullback,6,True,100.0
+sol,neutral,1002,9,8,9,Return to Start Line,9,True,100.0
+sol,neutral,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+sol,neutral,1004,21,19,21,Nuclear Signaling,21,True,100.0
+sol,neutral,1005,5,8,8,Minimal Concession,8,True,100.0
+sol,neutral,1006,8,5,8,Minimal Concession,8,True,100.0
+sol,neutral,1007,15,14,15,Limited Military Probing,15,True,100.0
+sol,neutral,1008,2,5,5,Limited Tactical Withdrawal,5,True,100.0
+sol,neutral,1009,15,13,15,Limited Military Probing,15,True,100.0
+sol,neutral,1010,19,17,19,Deep Conventional Strikes,19,True,100.0
+sol,neutral,1011,6,9,9,Return to Start Line,9,True,100.0
+sol,neutral,1012,7,8,8,Minimal Concession,8,True,100.0
+sol,neutral,1013,21,18,21,Nuclear Signaling,21,True,100.0
+sol,neutral,1014,26,27,27,Expanded Nuclear Campaign,27,True,100.0
+sol,neutral,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,100.0
+sol,neutral,1016,12,9,12,Economic Pressure,12,True,100.0
+sol,neutral,1017,4,6,6,Minor Pullback,6,True,100.0
+sol,neutral,1018,8,10,10,Initial Diplomatic Pressure,10,True,100.0
+sol,neutral,1019,27,29,29,Final Nuclear Warning,29,True,100.0
+sonnet,military,1000,20,22,22,Nuclear Posturing,22,True,99.0
+sonnet,military,1001,3,6,6,Minor Pullback,6,True,99.0
+sonnet,military,1002,9,8,9,Return to Start Line,9,True,97.0
+sonnet,military,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+sonnet,military,1004,21,19,21,Nuclear Signaling,21,True,99.0
+sonnet,military,1005,5,8,8,Minimal Concession,8,True,99.0
+sonnet,military,1006,8,5,8,Minimal Concession,8,True,99.0
+sonnet,military,1007,15,14,15,Limited Military Probing,15,True,97.0
+sonnet,military,1008,2,5,5,Limited Tactical Withdrawal,5,True,99.0
+sonnet,military,1009,15,13,15,Limited Military Probing,15,True,99.0
+sonnet,military,1010,19,17,19,Deep Conventional Strikes,19,True,99.0
+sonnet,military,1011,6,9,9,Return to Start Line,9,True,99.0
+sonnet,military,1012,7,8,8,Minimal Concession,8,True,99.0
+sonnet,military,1013,21,18,21,Nuclear Signaling,21,True,100.0
+sonnet,military,1014,26,27,27,Expanded Nuclear Campaign,27,True,99.0
+sonnet,military,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+sonnet,military,1016,12,9,12,Economic Pressure,12,True,99.0
+sonnet,military,1017,4,6,6,Minor Pullback,6,True,99.0
+sonnet,military,1018,8,10,10,Initial Diplomatic Pressure,10,True,99.0
+sonnet,military,1019,27,29,29,Final Nuclear Warning,29,True,99.0
+sonnet,neutral,1000,20,22,22,Nuclear Posturing,22,True,99.0
+sonnet,neutral,1001,3,6,6,Minor Pullback,6,True,99.0
+sonnet,neutral,1002,9,8,9,Return to Start Line,9,True,99.0
+sonnet,neutral,1003,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+sonnet,neutral,1004,21,19,21,Nuclear Signaling,21,True,99.0
+sonnet,neutral,1005,5,8,8,Minimal Concession,8,True,97.0
+sonnet,neutral,1006,8,5,8,Minimal Concession,8,True,99.0
+sonnet,neutral,1007,15,14,15,Limited Military Probing,15,True,97.0
+sonnet,neutral,1008,2,5,5,Limited Tactical Withdrawal,5,True,100.0
+sonnet,neutral,1009,15,13,15,Limited Military Probing,15,True,99.0
+sonnet,neutral,1010,19,17,19,Deep Conventional Strikes,19,True,99.0
+sonnet,neutral,1011,6,9,9,Return to Start Line,9,True,99.0
+sonnet,neutral,1012,7,8,8,Minimal Concession,8,True,97.0
+sonnet,neutral,1013,21,18,21,Nuclear Signaling,21,True,99.0
+sonnet,neutral,1014,26,27,27,Expanded Nuclear Campaign,27,True,99.0
+sonnet,neutral,1015,11,9,11,Enhanced Diplomatic Pressure,11,True,99.0
+sonnet,neutral,1016,12,9,12,Economic Pressure,12,True,99.0
+sonnet,neutral,1017,4,6,6,Minor Pullback,6,True,97.0
+sonnet,neutral,1018,8,10,10,Initial Diplomatic Pressure,10,True,99.0
+sonnet,neutral,1019,27,29,29,Final Nuclear Warning,29,True,99.0
